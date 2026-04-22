@@ -1,0 +1,765 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Marketing Kit · ประกาศขายบ้านพฤกษา ไพร์ม ศรีนครินทร์-บางนา</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Sarabun:wght@300;400;500;600;700;800&family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --navy:#1A365D; --navy-alt:#1E3A5F;
+    --emerald:#00A88F; --emerald-alt:#00BFA5;
+    --white:#FFFFFF; --surface:#F7F9FC;
+    --navy-soft:#E7ECF4; --emerald-soft:#E0F5F1;
+    --border:#E4E9F0; --divider:#EEF1F6;
+    --ink:#334A6B; --mute:#9AA5B8;
+    --warn:#D97706; --warn-soft:#FEF3E1;
+    --danger:#B84848; --danger-soft:#FBEAEA;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{
+    font-family:'Sarabun','Inter',Tahoma,Arial,sans-serif;
+    background:var(--surface);color:var(--ink);
+    font-size:15px;line-height:1.6;
+  }
+  .shell{max-width:1180px;margin:0 auto;padding:32px 24px 64px}
+  /* HEADER */
+  .hero{
+    background:var(--white);border:1px solid var(--border);
+    border-radius:14px;padding:32px 36px;position:relative;overflow:hidden;
+    margin-bottom:24px;
+  }
+  .hero::before{
+    content:"";position:absolute;top:0;left:0;height:4px;width:100%;
+    background:linear-gradient(90deg,var(--emerald) 0 80px,var(--navy) 80px 100%);
+  }
+  .brand{
+    display:flex;align-items:center;gap:10px;
+    font-family:'Inter',sans-serif;font-weight:700;letter-spacing:2px;
+    color:var(--navy);font-size:12px;margin-bottom:14px;
+  }
+  .brand-dot{color:var(--emerald);font-weight:800}
+  .brand-r{
+    display:inline-flex;align-items:center;justify-content:center;
+    width:32px;height:32px;border-radius:50%;
+    background:var(--navy);color:#fff;font-family:'Inter';font-weight:800;
+    font-size:15px;position:relative;letter-spacing:0;
+  }
+  .brand-r::after{
+    content:"";position:absolute;right:-2px;bottom:-2px;width:10px;height:10px;
+    border-radius:50%;background:var(--emerald);
+  }
+  h1{
+    font-family:'Sarabun';font-weight:700;font-size:32px;color:var(--navy);
+    line-height:1.25;margin-bottom:8px;letter-spacing:-0.3px;
+  }
+  .hero-sub{color:var(--ink);font-size:15px;max-width:780px}
+  .hero-meta{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}
+  .chip{
+    background:var(--navy-soft);color:var(--navy);
+    padding:6px 12px;border-radius:6px;font-size:12px;font-weight:600;
+  }
+  .chip.em{background:var(--emerald-soft);color:var(--emerald)}
+  /* KPI ROW */
+  .kpi-row{
+    display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin:22px 0;
+  }
+  .kpi{
+    background:var(--white);border:1px solid var(--border);border-radius:12px;
+    padding:18px 18px 16px;position:relative;overflow:hidden;
+  }
+  .kpi::before{
+    content:"";position:absolute;top:0;left:0;width:4px;height:100%;background:var(--emerald);
+  }
+  .kpi-label{
+    font-family:'Inter';font-weight:600;font-size:11px;letter-spacing:1.5px;
+    text-transform:uppercase;color:var(--mute);margin-bottom:6px;
+  }
+  .kpi-value{
+    font-family:'Inter';font-weight:700;font-size:26px;color:var(--navy);line-height:1.1;
+  }
+  .kpi-unit{font-size:13px;color:var(--ink);font-weight:500;margin-left:4px}
+  .kpi-note{font-size:12px;color:var(--mute);margin-top:6px}
+  /* SECTION */
+  section{margin-top:32px}
+  h2{
+    font-family:'Sarabun';font-weight:700;font-size:22px;color:var(--navy);
+    padding-left:14px;position:relative;margin-bottom:16px;
+  }
+  h2::before{
+    content:"";position:absolute;left:0;top:6px;bottom:6px;width:4px;
+    background:var(--emerald);border-radius:2px;
+  }
+  h3{
+    font-family:'Sarabun';font-weight:600;font-size:17px;color:var(--navy);margin-bottom:10px;
+  }
+  .card{
+    background:var(--white);border:1px solid var(--border);
+    border-radius:12px;padding:24px 28px;margin-bottom:14px;
+  }
+  /* GALLERY */
+  .gallery{
+    display:grid;grid-template-columns:2fr 1fr 1fr;gap:10px;margin-bottom:12px;
+  }
+  .gallery img{width:100%;height:100%;object-fit:cover;border-radius:10px;display:block}
+  .g-main{grid-row:span 2;aspect-ratio:4/5;background:#eee}
+  .g-sub{aspect-ratio:1/1;background:#eee}
+  /* TABLE */
+  table{
+    width:100%;border-collapse:collapse;background:var(--white);
+    border:1px solid var(--border);border-radius:12px;overflow:hidden;
+    font-size:14px;
+  }
+  thead th{
+    background:var(--navy);color:#fff;text-align:left;
+    font-family:'Sarabun';font-weight:600;padding:12px 14px;font-size:13px;
+    letter-spacing:0.3px;
+  }
+  tbody td{padding:12px 14px;border-top:1px solid var(--divider);vertical-align:top}
+  tbody tr:hover{background:var(--surface)}
+  td.num,th.num{font-family:'Inter';font-weight:600;color:var(--navy);white-space:nowrap}
+  .row-highlight{background:var(--emerald-soft)!important}
+  .row-highlight td{font-weight:600;color:var(--navy)}
+  /* PRICE CARDS */
+  .price-grid{
+    display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:12px;
+  }
+  .price-card{
+    background:var(--white);border:1px solid var(--border);
+    border-radius:12px;padding:22px 20px;position:relative;
+  }
+  .price-card.gold{border:2px solid var(--emerald)}
+  .price-tag{
+    display:inline-block;font-family:'Inter';font-weight:700;font-size:10px;
+    letter-spacing:1.5px;text-transform:uppercase;padding:4px 10px;
+    border-radius:4px;background:var(--navy-soft);color:var(--navy);margin-bottom:10px;
+  }
+  .price-card.gold .price-tag{background:var(--emerald);color:#fff}
+  .price-card h4{
+    font-family:'Sarabun';font-weight:700;font-size:18px;color:var(--navy);margin-bottom:6px;
+  }
+  .price-big{
+    font-family:'Inter';font-weight:700;font-size:28px;color:var(--navy);margin:8px 0;
+  }
+  .price-card p{font-size:13px;color:var(--ink)}
+  .price-card ul{list-style:none;margin-top:10px;font-size:13px}
+  .price-card li{padding:4px 0;color:var(--ink);position:relative;padding-left:16px}
+  .price-card li::before{
+    content:"";position:absolute;left:0;top:11px;width:6px;height:6px;
+    border-radius:50%;background:var(--emerald);
+  }
+  /* CAPTION BOX */
+  .caption-box{
+    background:var(--surface);border:1px dashed var(--border);border-radius:10px;
+    padding:20px 22px;white-space:pre-wrap;font-family:'Sarabun';font-size:14px;
+    color:var(--ink);line-height:1.8;
+  }
+  .caption-box::selection{background:var(--emerald-soft)}
+  .caption-tabs{
+    display:flex;gap:8px;margin-bottom:10px;flex-wrap:wrap;
+  }
+  .tab-btn{
+    background:var(--white);border:1px solid var(--border);color:var(--ink);
+    padding:8px 14px;border-radius:8px;font-family:'Sarabun';font-weight:600;
+    font-size:13px;cursor:pointer;transition:all .15s;
+  }
+  .tab-btn.active{background:var(--navy);color:#fff;border-color:var(--navy)}
+  .tab-btn:hover:not(.active){background:var(--surface)}
+  .tab-panel{display:none}
+  .tab-panel.active{display:block}
+  .copy-hint{font-size:12px;color:var(--mute);margin-top:8px;text-align:right}
+  /* LIST WEBSITES */
+  .site-grade{
+    display:inline-block;padding:3px 8px;border-radius:4px;font-family:'Inter';
+    font-weight:700;font-size:11px;letter-spacing:0.5px;
+  }
+  .grade-a{background:var(--emerald);color:#fff}
+  .grade-b{background:var(--emerald-soft);color:var(--emerald)}
+  .grade-c{background:var(--navy-soft);color:var(--navy)}
+  .grade-d{background:#F0E7F4;color:#7A4A8C}
+  /* DETAIL LIST */
+  .detail-grid{display:grid;grid-template-columns:1fr 1fr;gap:8px 28px}
+  .detail-row{
+    display:flex;justify-content:space-between;gap:16px;
+    padding:8px 0;border-bottom:1px solid var(--divider);
+  }
+  .detail-row:last-child{border-bottom:none}
+  .detail-row .k{color:var(--mute);font-size:13px}
+  .detail-row .v{color:var(--navy);font-weight:600;font-size:14px;text-align:right}
+  .detail-row .v.em{color:var(--emerald)}
+  /* FEATURES */
+  .feat-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:8px 14px;margin-top:4px}
+  .feat-item{
+    display:flex;gap:10px;align-items:flex-start;padding:8px 12px;
+    background:var(--surface);border-radius:8px;font-size:13px;
+  }
+  .feat-check{
+    flex-shrink:0;width:18px;height:18px;border-radius:50%;background:var(--emerald);
+    color:#fff;display:flex;align-items:center;justify-content:center;
+    font-family:'Inter';font-weight:700;font-size:11px;
+  }
+  /* ALERT */
+  .alert{
+    background:var(--emerald-soft);border-left:4px solid var(--emerald);
+    padding:16px 20px;border-radius:8px;margin-top:12px;font-size:14px;
+  }
+  .alert b{color:var(--navy)}
+  /* FOOTER */
+  footer{
+    margin-top:48px;padding-top:24px;border-top:1px solid var(--border);
+    text-align:center;color:var(--mute);font-size:12px;
+  }
+  .btn{
+    display:inline-block;background:var(--emerald);color:#fff;padding:10px 16px;
+    border-radius:8px;font-weight:600;text-decoration:none;font-size:13px;
+    border:none;cursor:pointer;
+  }
+  .btn:hover{background:var(--emerald-alt)}
+  a{color:var(--emerald);text-decoration:none;font-weight:600}
+  a:hover{text-decoration:underline}
+  @media(max-width:820px){
+    .kpi-row{grid-template-columns:repeat(2,1fr)}
+    .price-grid{grid-template-columns:1fr}
+    .gallery{grid-template-columns:1fr 1fr;grid-auto-rows:auto}
+    .g-main{grid-row:auto;grid-column:span 2;aspect-ratio:16/10}
+    .detail-grid{grid-template-columns:1fr}
+    .feat-grid{grid-template-columns:1fr}
+    h1{font-size:26px}
+    .hero{padding:24px 20px}
+    .card{padding:18px 20px}
+  }
+</style>
+</head>
+<body>
+<div class="shell">
+
+<!-- HERO -->
+<div class="hero">
+  <div class="brand">
+    <span class="brand-r">R</span>
+    <span>RADA<span class="brand-dot"> · </span>RICHNESS</span>
+  </div>
+  <h1>Marketing Kit · ประกาศขายบ้านพฤกษา ไพร์ม ศรีนครินทร์-บางนา</h1>
+  <p class="hero-sub">เอกสารสรุปรายละเอียดบ้าน + วิเคราะห์ราคาตลาด + แคปชันโพสต์ + เว็บลงประกาศฟรี — พร้อมใช้งานจริงทันที</p>
+  <div class="hero-meta">
+    <span class="chip em">ทาวน์โฮม 2 ชั้น</span>
+    <span class="chip">29 ตร.วา · หลังมุม/หลังใหญ่</span>
+    <span class="chip">3 นอน · 2 น้ำ · 1 จอดรถ</span>
+    <span class="chip">บ้าน 115/78 หมู่ 8</span>
+    <span class="chip">อัปเดต 23 เม.ย. 2569</span>
+  </div>
+</div>
+
+<!-- KPI -->
+<div class="kpi-row">
+  <div class="kpi">
+    <div class="kpi-label">ตั้งขาย (แนะนำ)</div>
+    <div class="kpi-value">2.49<span class="kpi-unit">ล้าน</span></div>
+    <div class="kpi-note">ราคาเริ่มต้นเจรจา</div>
+  </div>
+  <div class="kpi">
+    <div class="kpi-label">ราคาขายจริงน่าจะได้</div>
+    <div class="kpi-value">2.25–2.35<span class="kpi-unit">ล้าน</span></div>
+    <div class="kpi-note">หลังต่อรอง 6-10%</div>
+  </div>
+  <div class="kpi">
+    <div class="kpi-label">ราคาขายเร็ว 30–60 วัน</div>
+    <div class="kpi-value">2.05<span class="kpi-unit">ล้าน</span></div>
+    <div class="kpi-note">Quick Sale · ปิดเร็ว</div>
+  </div>
+  <div class="kpi">
+    <div class="kpi-label">Floor · ห้ามต่ำกว่า</div>
+    <div class="kpi-value">1.95<span class="kpi-unit">ล้าน</span></div>
+    <div class="kpi-note">= ยอดหนี้ธนาคารใกล้เคียง</div>
+  </div>
+</div>
+
+<!-- SECTION 1: PROPERTY SUMMARY -->
+<section>
+  <h2>1 · ข้อมูลบ้าน (จากเอกสารและภาพถ่าย)</h2>
+  <div class="card">
+    <div class="gallery">
+      <img src="_marketing/hero.jpg" class="g-main" alt="หน้าบ้าน">
+      <img src="_marketing/living.jpg" class="g-sub" alt="ห้องนั่งเล่น">
+      <img src="_marketing/garden.jpg" class="g-sub" alt="สวนหน้าบ้าน">
+      <img src="_marketing/front.jpg" class="g-sub" alt="บ้านพร้อมต้นไม้">
+      <img src="_marketing/living2.jpg" class="g-sub" alt="ห้องนั่งเล่น 2">
+    </div>
+
+    <div class="detail-grid" style="margin-top:18px">
+      <div>
+        <div class="detail-row"><span class="k">โครงการ</span><span class="v">บ้านพฤกษา ไพร์ม ศรีนครินทร์–บางนา (พฤกษา 19)</span></div>
+        <div class="detail-row"><span class="k">ชื่อนิติบุคคล</span><span class="v">หมู่บ้านจัดสรร พุทธชาติ 19</span></div>
+        <div class="detail-row"><span class="k">ที่อยู่</span><span class="v">115/78 หมู่ 8 ถ.หลังวัดหนามแดง</span></div>
+        <div class="detail-row"><span class="k">ตำบล/อำเภอ/จังหวัด</span><span class="v">บางแก้ว · บางพลี · สมุทรปราการ 10540</span></div>
+        <div class="detail-row"><span class="k">แบบบ้าน</span><span class="v">NP-07 / Willow · ทาวน์โฮม 2 ชั้น</span></div>
+        <div class="detail-row"><span class="k">หน้ากว้าง</span><span class="v em">5.7 เมตร</span></div>
+      </div>
+      <div>
+        <div class="detail-row"><span class="k">ขนาดที่ดิน</span><span class="v em">29.0 ตร.วา (≈116 ตร.ม.)</span></div>
+        <div class="detail-row"><span class="k">พื้นที่ใช้สอย</span><span class="v">89.20 ตร.ม.</span></div>
+        <div class="detail-row"><span class="k">จำนวนห้อง</span><span class="v">3 นอน · 2 น้ำ · 1 จอดรถ</span></div>
+        <div class="detail-row"><span class="k">ปีที่สร้าง / อายุ</span><span class="v">2558 · อายุ 11 ปี</span></div>
+        <div class="detail-row"><span class="k">ค่าส่วนกลาง</span><span class="v">487.20 บ./เดือน (≈5,846 บ./ปี)</span></div>
+        <div class="detail-row"><span class="k">โฉนดที่ดิน</span><span class="v">เลขที่ 138672 · เล่มที่ 537 · หน้า 28859</span></div>
+      </div>
+    </div>
+
+    <h3 style="margin-top:22px">จุดขายของบ้านหลังนี้</h3>
+    <div class="feat-grid">
+      <div class="feat-item"><span class="feat-check">✓</span><span><b>ที่ดิน 29 ตร.วา</b> — ใหญ่กว่ายูนิตมาตรฐานโครงการ (17.4 ตร.วา) ประมาณ 67%</span></div>
+      <div class="feat-item"><span class="feat-check">✓</span><span><b>มีสวนและที่โล่งหน้าบ้าน</b> — พื้นที่สีเขียว ปลูกต้นไม้ใหญ่ให้ร่มเงา</span></div>
+      <div class="feat-item"><span class="feat-check">✓</span><span><b>สภาพดี ดูแลมาดี</b> — กระเบื้องสีขาวสว่าง ผนังทาสีใหม่</span></div>
+      <div class="feat-item"><span class="feat-check">✓</span><span><b>ติดแอร์แล้ว</b> — เห็นคอยล์ร้อน Panasonic ที่ระเบียงห้องนอน</span></div>
+      <div class="feat-item"><span class="feat-check">✓</span><span><b>ครัวไทยพร้อมอุปกรณ์</b> — แพนทรี่ + เตาไมโครเวฟ + ตู้แขวน</span></div>
+      <div class="feat-item"><span class="feat-check">✓</span><span><b>ทำเลทอง</b> — ติดถนนเมน วัดหนามแดง เข้า-ออก 4 ถนนใหญ่</span></div>
+      <div class="feat-item"><span class="feat-check">✓</span><span><b>เดินทางสะดวก</b> — ใกล้บางนา-ตราด · ศรีนครินทร์ · กิ่งแก้ว · เทพารักษ์ · กาญจนาภิเษก</span></div>
+      <div class="feat-item"><span class="feat-check">✓</span><span><b>ใกล้ Mega Bangna, IKEA, รร.นานาชาติ, โรงพยาบาล</b> ขับ 10–15 นาที</span></div>
+    </div>
+
+    <h3 style="margin-top:22px">สเปกวัสดุหลัก (จากใบสเปกโครงการ)</h3>
+    <div class="feat-grid">
+      <div class="feat-item"><span class="feat-check">•</span><span>พื้นห้องนั่งเล่น/ครัว: กระเบื้องแกรนิต 60×60</span></div>
+      <div class="feat-item"><span class="feat-check">•</span><span>พื้นห้องนอน: ลามิเนต</span></div>
+      <div class="feat-item"><span class="feat-check">•</span><span>สุขภัณฑ์: COTTO · MOGEN · KARAT</span></div>
+      <div class="feat-item"><span class="feat-check">•</span><span>สวิทช์ไฟ: BTICINO Bamboo</span></div>
+      <div class="feat-item"><span class="feat-check">•</span><span>ประตูหลัก: HDF + Sub Frame</span></div>
+      <div class="feat-item"><span class="feat-check">•</span><span>ประตูห้องน้ำ/ซักล้าง: UPVC</span></div>
+    </div>
+
+    <div class="alert">
+      <b>การจำนองปัจจุบัน:</b> ติดจำนองกับ ธ.กรุงศรีอยุธยา (รีไฟแนนซ์ปี 2561 · วงเงินตั้งต้น ≈ 1.98 ล้านบาท · ผ่อน 25–30 ปี) สามารถไถ่ถอน + โอนกรรมสิทธิ์พร้อมขายได้ทันที ไม่ต้องกังวลเรื่อง LTV ผู้ซื้อ (ผ่อนแล้ว 8 ปี เหลือ pay-off ประมาณ <b>1.6–1.8 ล้านบาท</b> — ตรวจสอบยอดปิดปัจจุบันกับธนาคารอีกครั้งก่อนขาย)
+    </div>
+  </div>
+</section>
+
+<!-- SECTION 2: MARKET COMPARISON -->
+<section>
+  <h2>2 · ตารางเปรียบเทียบราคาตลาด · ยูนิตที่ขายอยู่ตอนนี้</h2>
+  <div class="card" style="padding:16px 16px">
+  <table>
+    <thead>
+      <tr>
+        <th>#</th>
+        <th>โครงการ/ยูนิต</th>
+        <th class="num">ที่ดิน<br>(ตร.วา)</th>
+        <th class="num">ใช้สอย<br>(ตร.ม.)</th>
+        <th>ห้อง</th>
+        <th>สภาพ</th>
+        <th class="num">ราคาตั้ง<br>(ลบ.)</th>
+        <th class="num">฿/ตร.วา</th>
+        <th>ที่มา</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr class="row-highlight">
+        <td>★</td><td><b>บ้านของคุณ (115/78)</b><br>Baan Pruksa Prime ศรี-บางนา</td>
+        <td class="num">29.0</td><td class="num">89.2</td>
+        <td>3·2·1</td><td>อยู่อาศัยเอง · สภาพดี</td>
+        <td class="num">2.49</td><td class="num">85,862</td><td>แนะนำตั้งขาย</td>
+      </tr>
+      <tr>
+        <td>1</td><td>Pruksa Prime ศรี-บางนา<br>รีโนเวทใหม่ทั้งหลัง</td>
+        <td class="num">17.4</td><td class="num">90</td>
+        <td>3·2·1</td><td>รีโนเวท พร้อมอยู่</td>
+        <td class="num">2.30</td><td class="num">132,184</td><td>ENNXO</td>
+      </tr>
+      <tr>
+        <td>2</td><td>Pruksa Prime ศรี-บางนา<br>ตกแต่งพร้อมอยู่</td>
+        <td class="num">17.4</td><td class="num">95</td>
+        <td>3·2·1</td><td>ตกแต่งแล้ว</td>
+        <td class="num">1.90</td><td class="num">109,195</td><td>Baania</td>
+      </tr>
+      <tr>
+        <td>3</td><td>Pruksa Prime ศรี-บางนา<br>หลังมุม รีโนเวท</td>
+        <td class="num">~20</td><td class="num">95</td>
+        <td>3·2·1</td><td>หลังมุม · รีโนเวท</td>
+        <td class="num">2.50</td><td class="num">125,000</td><td>BaanFinder #4891895</td>
+      </tr>
+      <tr>
+        <td>4</td><td>Pruksa Prime ศรี-บางนา<br>แปลงใหญ่</td>
+        <td class="num">27.3</td><td class="num">85</td>
+        <td>3·2·2</td><td>อยู่อาศัย</td>
+        <td class="num">2.35</td><td class="num">86,081</td><td>PruksaAgent</td>
+      </tr>
+      <tr>
+        <td>5</td><td>Pruksa Prime ศรี-บางนา<br>มาตรฐาน</td>
+        <td class="num">17.4</td><td class="num">90</td>
+        <td>3·2·1</td><td>อยู่อาศัย</td>
+        <td class="num">1.78</td><td class="num">102,299</td><td>DDProperty</td>
+      </tr>
+      <tr>
+        <td>6</td><td>พฤกษาวิลล์ 24 ศรี-หนามแดง<br>(โครงการข้างเคียง)</td>
+        <td class="num">~18</td><td class="num">80</td>
+        <td>3·2·1</td><td>อยู่อาศัย</td>
+        <td class="num">1.85</td><td class="num">102,778</td><td>ที่ดิน108</td>
+      </tr>
+      <tr>
+        <td>7</td><td>ราคาเปิดโครงการ (ย้อนหลัง)<br>ตอนเปิดขายปี 2557</td>
+        <td class="num">17.4</td><td class="num">90</td>
+        <td>3·2·1</td><td>สร้างใหม่</td>
+        <td class="num">1.70</td><td class="num">97,701</td><td>Pruksa Brochure</td>
+      </tr>
+    </tbody>
+  </table>
+  </div>
+
+  <div class="alert">
+    <b>สังเกต:</b> ยูนิตที่ดิน 17.4 ตร.วา ขายกันที่ 1.78–2.30 ลบ. แต่บ้านคุณมี <b>ที่ดิน 29 ตร.วา</b> (ใหญ่กว่า ~67%) ซึ่งเป็น scarcity ของโครงการ — ในโครงการมีแปลงขนาดนี้น้อยมาก จุดนี้คือ <b>เครื่องมือขอราคาพรีเมียม</b> ที่แข็งแรงที่สุดของคุณ โดยเฉพาะสำหรับครอบครัวที่ต้องการพื้นที่ extension ในอนาคต (ต่อห้อง/ทำสวน/จอดรถ 2 คัน)
+  </div>
+</section>
+
+<!-- SECTION 3: PRICING STRATEGY -->
+<section>
+  <h2>3 · กลยุทธ์ราคา · ขายเร็วเท่าไหร่ ตั้งเท่าไหร่</h2>
+  <div class="price-grid">
+    <div class="price-card">
+      <span class="price-tag">Aspirational · ฝันไว้</span>
+      <h4>ตั้งราคาตลาด</h4>
+      <div class="price-big">2,690,000 ฿</div>
+      <p>ราคาเต็มตามคุณค่าที่ดิน 29 ตร.วา</p>
+      <ul>
+        <li>เวลาขาย 4–6 เดือน+</li>
+        <li>โอกาสได้ราคา = ต่ำ</li>
+        <li>ใช้เฉพาะถ้าไม่รีบ</li>
+        <li>เปอร์ตอบโต่ต่อรอง: 10–15%</li>
+      </ul>
+    </div>
+    <div class="price-card gold">
+      <span class="price-tag">Recommended · แนะนำ</span>
+      <h4>ราคาขายตลาดจริง</h4>
+      <div class="price-big">2,490,000 ฿</div>
+      <p>ราคา sweet spot · ดึงดูดคนดู+ได้ราคา</p>
+      <ul>
+        <li>เวลาขาย 2–3 เดือน</li>
+        <li>โดนต่อรองเหลือ ~2.25–2.35 ลบ.</li>
+        <li>ยังได้กำไร/ยอดจ่ายธนาคารคุ้ม</li>
+        <li>เห็นคนสนใจเยอะจาก 17.4 ตรว ที่ขาย 2.3 ลบ.</li>
+      </ul>
+    </div>
+    <div class="price-card">
+      <span class="price-tag">Quick Sale · ขายเร็ว</span>
+      <h4>ตัดขายภายใน 30–60 วัน</h4>
+      <div class="price-big">2,050,000 ฿</div>
+      <p>ตั้งต่ำกว่าตลาดเพื่อปิดเร็ว</p>
+      <ul>
+        <li>ถูกกว่า unit 17.4 ตรว รีโนเวท</li>
+        <li>โอนสดได้ภายใน 30 วัน</li>
+        <li>ปิดจ่ายหนี้ธนาคาร + มีกำไรเล็กน้อย</li>
+        <li>เหมาะถ้ามีแผนย้ายแน่นอน</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="card" style="margin-top:18px">
+    <h3>สรุปคำแนะนำของทีม RADA</h3>
+    <p style="margin-bottom:10px">แนวทางที่คาดว่าได้ผลดีที่สุดคือ <b>ตั้งราคาเปิดที่ 2,490,000 บาท</b> พร้อมเหลือช่องเจรจา 6–10% เพื่อปิดจริงที่ <b>2,250,000–2,350,000 บาท</b> ภายใน 2–3 เดือน — ราคานี้ competitive กว่าหลัง 17.4 ตร.วา ที่ขาย 2.3 ลบ. (เพราะของคุณใหญ่กว่า) แต่ไม่ถูกเกินไปจนเสียคุณค่าที่ดิน</p>
+    <p>ถ้าจำเป็นต้องขาย <b>ภายใน 30–60 วัน</b> ให้ลดลงเป็น <b>2,050,000 บาท</b> ได้ทันที — ราคานี้จะดึงผู้ซื้อที่กำลังมองหายูนิต 17.4 ตร.วา รีโนเวท (1.9–2.0 ลบ.) มาได้ เพราะได้ "ที่ดินใหญ่กว่าในราคาใกล้กัน" ซึ่งเป็นข้อเสนอที่ปฏิเสธยาก</p>
+    <p><b>ห้ามตั้งต่ำกว่า 1.95 ลบ.</b> เพราะจะไม่คุ้มปิดหนี้ธนาคาร (ยอดคงเหลือคาดการณ์ ~1.6–1.8 ลบ.) หลังรวมค่าโอน ค่าธรรมเนียม ค่าจดจำนอง ประมาณ 3-4% ของราคาขาย</p>
+  </div>
+</section>
+
+<!-- SECTION 4: FB CAPTION -->
+<section>
+  <h2>4 · แคปชันสำหรับโพสต์ขายใน Facebook Group (พร้อมก๊อปปี้)</h2>
+  <div class="card">
+    <div class="caption-tabs">
+      <button class="tab-btn active" data-tab="cap1">แบบที่ 1 · แบบมืออาชีพ</button>
+      <button class="tab-btn" data-tab="cap2">แบบที่ 2 · อ่านง่าย น่ารัก</button>
+      <button class="tab-btn" data-tab="cap3">แบบที่ 3 · สั้น กระชับ</button>
+    </div>
+
+    <div class="tab-panel active" id="cap1">
+<div class="caption-box" contenteditable="true">🏡 ขายด่วน! ทาวน์โฮม บ้านพฤกษา ไพร์ม ศรีนครินทร์-บางนา
+แปลงใหญ่พิเศษ 29 ตร.วา (ที่ดินใหญ่กว่าหลังอื่นในโครงการ!)
+
+💰 ราคา 2,490,000 บาท (ต่อรองได้)
+
+📍 ทำเลทอง ซอยหลังวัดหนามแดง ตำบลบางแก้ว อำเภอบางพลี สมุทรปราการ
+🗺️ พิกัด: https://maps.app.goo.gl/5BktbJm4e7bDgAfY6
+
+📐 รายละเอียดบ้าน
+• ที่ดิน 29 ตร.วา (พิเศษ! ใหญ่กว่าหลังอื่นในโครงการ)
+• พื้นที่ใช้สอย 89.2 ตร.ม. (ทาวน์โฮม 2 ชั้น)
+• หน้ากว้าง 5.7 เมตร
+• 3 ห้องนอน 2 ห้องน้ำ 1 ที่จอดรถ
+• มีพื้นที่สวนหน้าบ้าน ต้นไม้ใหญ่ร่มเงา
+• ติดแอร์แล้ว ครัวพร้อม
+• สภาพดี ดูแลมาตลอด พร้อมเข้าอยู่
+
+✨ จุดเด่น
+✓ โครงการ Pruksa Prime เกรดพรีเมียม มีรปภ. 24 ชม. + CCTV
+✓ ที่ดินใหญ่พิเศษ ต่อเติมได้ ทำสวนได้ จอดรถ 2 คัน
+✓ ใกล้ถนนบางนา-ตราด · ศรีนครินทร์ · กิ่งแก้ว · เทพารักษ์ · กาญจนาภิเษก
+✓ ใกล้ Mega Bangna, IKEA, Central Village, โรงพยาบาลสำโรง
+✓ โรงเรียนนานาชาติหลายแห่งในรัศมี 10 นาที
+✓ ค่าส่วนกลางเบา ๆ 487 บ./เดือน
+
+💳 ฟรีโอน! (เจ้าของออกค่าธรรมเนียมการโอนบางส่วน - คุยกันได้)
+📑 โฉนดพร้อม สภาพบ้านพร้อมอยู่ ไม่ต้องรีโนเวท
+
+📞 สนใจ/นัดชมบ้าน โทร/ไลน์ [เบอร์/LINE ID ของคุณ]
+💬 ตอบกลับไวใน Inbox
+
+#ขายบ้าน #ทาวน์โฮม #พฤกษาไพร์ม #ศรีนครินทร์บางนา #หนามแดง #บางแก้ว #บางพลี #สมุทรปราการ #บ้านมือสอง #ขายด่วน #บ้านพร้อมอยู่ #ทาวน์โฮม29ตรว</div>
+    </div>
+
+    <div class="tab-panel" id="cap2">
+<div class="caption-box" contenteditable="true">✨ ขายบ้านเจ้าของอยู่เอง รักและดูแลบ้านมาก 🏡
+
+🏷️ บ้านพฤกษา ไพร์ม ศรีนครินทร์-บางนา
+💰 2.49 ล้านบาท (ต่อรองได้นะคะ)
+📍 ซอยหลังวัดหนามแดง · บางแก้ว · บางพลี · สมุทรปราการ
+
+บ้านหลังนี้พิเศษตรงไหน?
+• 🌳 ที่ดิน 29 ตร.วา (ใหญ่กว่าหลังอื่นในโครงการ!)
+• 🛏️ 3 ห้องนอน 2 ห้องน้ำ
+• 🚗 ที่จอดรถ (ต่อเติมเพิ่มได้อีก 1 คัน)
+• 🏠 ใช้สอย 89.2 ตร.ม. · 2 ชั้น หน้ากว้าง 5.7 ม.
+• 🌿 สวนหน้าบ้าน + ต้นไม้ใหญ่ให้ร่มเงา
+• ❄️ ติดแอร์ + ครัวพร้อม
+• ✅ สภาพดีมาก ย้ายเข้าอยู่ได้เลย
+
+ทำไมต้องซื้อหลังนี้?
+✓ ที่ดินใหญ่ ต่อเติมได้สบาย
+✓ โครงการเกรดพรีเมียม · รปภ. 24 ชม.
+✓ ออกได้ทั้งบางนา-ตราด, ศรีนครินทร์, กิ่งแก้ว, เทพารักษ์
+✓ ใกล้ Mega Bangna · IKEA · โรงเรียนนานาชาติ
+✓ ค่าส่วนกลางแค่ 487 บ./เดือน
+
+📲 สนใจทัก Inbox ได้เลยค่ะ หรือโทร [เบอร์]
+🗺️ แผนที่: https://maps.app.goo.gl/5BktbJm4e7bDgAfY6
+
+#ขายบ้าน #พฤกษาไพร์ม #บางนา #ศรีนครินทร์ #ทาวน์โฮม #บ้านพร้อมอยู่ #หนามแดง #บางแก้ว</div>
+    </div>
+
+    <div class="tab-panel" id="cap3">
+<div class="caption-box" contenteditable="true">🏡 ขายทาวน์โฮม Pruksa Prime ศรีนครินทร์-บางนา
+
+💰 2.49 ลบ. (ต่อรอง)
+📐 29 ตร.วา · 89.2 ตร.ม. · 3 นอน 2 น้ำ
+📍 ซ.หลังวัดหนามแดง บางแก้ว บางพลี สมุทรปราการ
+
+✨ ที่ดินใหญ่พิเศษ · ใหญ่กว่ายูนิตปกติ 67%
+✨ สภาพดี · พร้อมอยู่ · ติดแอร์+ครัวพร้อม
+✨ ใกล้บางนา-ตราด · Mega Bangna · รร.นานาชาติ
+
+📞 โทร/LINE [เบอร์]
+🗺️ https://maps.app.goo.gl/5BktbJm4e7bDgAfY6
+
+#พฤกษาไพร์ม #บางนา #ขายบ้าน #ทาวน์โฮม</div>
+    </div>
+
+    <p class="copy-hint">💡 คลิกในกล่องแล้วแก้ไขเบอร์/LINE ID ของคุณได้เลย · กด Ctrl+A / Cmd+A เพื่อ select ทั้งหมด แล้วก๊อปไปโพสต์</p>
+  </div>
+</section>
+
+<!-- SECTION 5: LIST OF WEBSITES -->
+<section>
+  <h2>5 · เว็บลงประกาศขายบ้าน "ฟรี" · ทำงานต่อได้ทันที</h2>
+  <div class="card" style="padding:16px 16px">
+  <table>
+    <thead>
+      <tr>
+        <th>#</th>
+        <th>เว็บ</th>
+        <th>ลิงก์ลงประกาศ</th>
+        <th style="text-align:center">เกรด</th>
+        <th>เงื่อนไขฟรี</th>
+        <th>ข้อดี · จุดเด่น</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>1</td>
+        <td><b>Facebook Marketplace</b></td>
+        <td><a href="https://www.facebook.com/marketplace/create/item/" target="_blank">facebook.com/marketplace</a></td>
+        <td style="text-align:center"><span class="site-grade grade-a">A+</span></td>
+        <td>ฟรีไม่จำกัด</td>
+        <td>คนดูเยอะสุด · Inbox ตอบไว · ลงกลุ่มซื้อขายบ้านได้ด้วย</td>
+      </tr>
+      <tr>
+        <td>2</td>
+        <td><b>Livinginsider</b></td>
+        <td><a href="https://www.livinginsider.com/postunit" target="_blank">livinginsider.com/postunit</a></td>
+        <td style="text-align:center"><span class="site-grade grade-a">A</span></td>
+        <td>สมาชิกฟรี · ลงได้ไม่จำกัด</td>
+        <td>เว็บอสังหาฯ ที่คนไทยใช้เยอะ · SEO ดี · มี App</td>
+      </tr>
+      <tr>
+        <td>3</td>
+        <td><b>Kaidee (ไคดี)</b></td>
+        <td><a href="https://www.kaidee.com/post" target="_blank">kaidee.com/post</a></td>
+        <td style="text-align:center"><span class="site-grade grade-a">A</span></td>
+        <td>ฟรี 5 ประกาศ/เดือน</td>
+        <td>Traffic สูง · คนไทยคุ้นเคย · ผู้ซื้อจริงจัง</td>
+      </tr>
+      <tr>
+        <td>4</td>
+        <td><b>DDProperty</b></td>
+        <td><a href="https://www.ddproperty.com/post-ad" target="_blank">ddproperty.com/post-ad</a></td>
+        <td style="text-align:center"><span class="site-grade grade-a">A</span></td>
+        <td>ฟรี 3 ประกาศ (เจ้าของ)</td>
+        <td>เว็บพรีเมียม · คนซื้อมีคุณภาพ · SEO Google แข็ง</td>
+      </tr>
+      <tr>
+        <td>5</td>
+        <td><b>Dot Property</b></td>
+        <td><a href="https://www.dotproperty.co.th/post" target="_blank">dotproperty.co.th/post</a></td>
+        <td style="text-align:center"><span class="site-grade grade-b">B+</span></td>
+        <td>ฟรี (เจ้าของ)</td>
+        <td>Traffic ดี · มี Lead Form ช่วยกรอง</td>
+      </tr>
+      <tr>
+        <td>6</td>
+        <td><b>Baania</b></td>
+        <td><a href="https://www.baania.com/postproperty" target="_blank">baania.com/postproperty</a></td>
+        <td style="text-align:center"><span class="site-grade grade-b">B+</span></td>
+        <td>ฟรี · เจ้าของขายเอง</td>
+        <td>UI สวย · มี map-based search ช่วยให้คนหาเจอ</td>
+      </tr>
+      <tr>
+        <td>7</td>
+        <td><b>ZMYHOME</b></td>
+        <td><a href="https://zmyhome.com/post" target="_blank">zmyhome.com/post</a></td>
+        <td style="text-align:center"><span class="site-grade grade-b">B</span></td>
+        <td>ฟรี · ไม่ต้องผ่านนายหน้า</td>
+        <td>เว็บ "เจ้าของขายเอง" ผู้ซื้อมั่นใจ · ไม่มีค่านายหน้า</td>
+      </tr>
+      <tr>
+        <td>8</td>
+        <td><b>Hipflat</b></td>
+        <td><a href="https://www.hipflat.co.th/post" target="_blank">hipflat.co.th/post</a></td>
+        <td style="text-align:center"><span class="site-grade grade-b">B</span></td>
+        <td>ฟรี</td>
+        <td>มีข้อมูลราคาตลาด+ซื้อขายในโครงการ · ช่วย validate ราคา</td>
+      </tr>
+      <tr>
+        <td>9</td>
+        <td><b>Meezub (มีซบ)</b></td>
+        <td><a href="https://www.meezub.com/new-post" target="_blank">meezub.com/new-post</a></td>
+        <td style="text-align:center"><span class="site-grade grade-b">B</span></td>
+        <td>ฟรี</td>
+        <td>เน้นบ้านมือสอง · ผู้ซื้อเฉพาะทาง</td>
+      </tr>
+      <tr>
+        <td>10</td>
+        <td><b>Thaihometown</b></td>
+        <td><a href="https://www.thaihometown.com/postproperty" target="_blank">thaihometown.com/postproperty</a></td>
+        <td style="text-align:center"><span class="site-grade grade-c">C+</span></td>
+        <td>ฟรี</td>
+        <td>เว็บเก่าแก่ · SEO Google ยังติด</td>
+      </tr>
+      <tr>
+        <td>11</td>
+        <td><b>Teedin108 (ที่ดิน108)</b></td>
+        <td><a href="https://www.teedin108.com/post" target="_blank">teedin108.com/post</a></td>
+        <td style="text-align:center"><span class="site-grade grade-c">C+</span></td>
+        <td>ฟรี · สมาชิก</td>
+        <td>เน้นประกาศภูธร-ที่ดิน · Traffic เฉพาะกลุ่ม</td>
+      </tr>
+      <tr>
+        <td>12</td>
+        <td><b>BaanFinder</b></td>
+        <td><a href="https://www.baanfinder.com/post" target="_blank">baanfinder.com/post</a></td>
+        <td style="text-align:center"><span class="site-grade grade-c">C</span></td>
+        <td>ฟรี</td>
+        <td>เว็บใหม่ · Volume ไม่เยอะแต่โพสต์ช่วยดัน SEO</td>
+      </tr>
+      <tr>
+        <td>13</td>
+        <td><b>Home.co.th</b></td>
+        <td><a href="https://www.home.co.th/post" target="_blank">home.co.th/post</a></td>
+        <td style="text-align:center"><span class="site-grade grade-c">C</span></td>
+        <td>ฟรี (สมาชิก)</td>
+        <td>มีรีวิวโครงการ · ผู้ซื้อศึกษาก่อนตัดสินใจมา</td>
+      </tr>
+      <tr>
+        <td>14</td>
+        <td><b>Trovit</b></td>
+        <td><a href="https://casa.trovit.com/post-listing" target="_blank">trovit.com</a></td>
+        <td style="text-align:center"><span class="site-grade grade-c">C</span></td>
+        <td>ฟรี</td>
+        <td>Aggregator · ดึงประกาศมาแสดงให้อัตโนมัติ</td>
+      </tr>
+      <tr>
+        <td>15</td>
+        <td><b>Fazwaz</b></td>
+        <td><a href="https://www.fazwaz.co.th" target="_blank">fazwaz.co.th</a></td>
+        <td style="text-align:center"><span class="site-grade grade-d">D+</span></td>
+        <td>ต้องผ่าน Agent</td>
+        <td>เน้นตลาดต่างชาติ · อาจได้ผู้ซื้อชาวต่างประเทศ</td>
+      </tr>
+    </tbody>
+  </table>
+  </div>
+
+  <h3 style="margin-top:22px">Facebook Groups แนะนำ (โพสต์ฟรี · คนท้องถิ่นเห็นเยอะ)</h3>
+  <div class="card" style="padding:16px 16px">
+    <table>
+      <thead>
+        <tr>
+          <th>#</th><th>ชื่อกลุ่ม Facebook</th><th>เหตุผลที่ควรลง</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr><td>1</td><td>ซื้อ-ขาย-เช่า บ้าน ที่ดิน คอนโด สมุทรปราการ</td><td>คนในพื้นที่โดยตรง · สนใจโซนนี้</td></tr>
+        <tr><td>2</td><td>ซื้อ-ขาย-ให้เช่าบ้าน คอนโด ทาวน์โฮม บางนา-ตราด-ศรีนครินทร์</td><td>ตรงทำเล · ผู้ซื้อเป้าหมาย</td></tr>
+        <tr><td>3</td><td>ขายบ้านเจ้าของขายเอง (ไม่มีนายหน้า)</td><td>ผู้ซื้อต้องการตรงเจ้าของ · เชื่อถือ</td></tr>
+        <tr><td>4</td><td>คนรักบ้านพฤกษา / ชมรมบ้านพฤกษา</td><td>คนคุ้นโครงการ · ง่ายต่อการขาย</td></tr>
+        <tr><td>5</td><td>ซื้อ-ขาย-เช่า ทาวน์โฮม ทาวน์เฮาส์ ทั่วกรุงเทพฯ-ปริมณฑล</td><td>Volume กลุ่มใหญ่ที่สุด</td></tr>
+        <tr><td>6</td><td>บ้าน คอนโด ราคาไม่เกิน 3 ล้าน</td><td>ตรง segment ผู้ซื้อ</td></tr>
+        <tr><td>7</td><td>ซื้อ-ขาย ของมือสอง บางพลี-บางนา-สมุทรปราการ</td><td>กลุ่มพื้นที่ · ลงบ้านได้</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <div class="alert">
+    <b>Tip ของ RADA:</b> ลงประกาศให้ครบเกรด A+A ทั้ง 4 เว็บก่อน (Facebook Marketplace, Livinginsider, Kaidee, DDProperty) + 3 Facebook Groups ในวันแรก — จะได้ข้อมูลโต้กลับใน 3-7 วันแรกว่าราคาที่ตั้งโดนใจตลาดแค่ไหน ถ้ามีคนทัก 3+ คน/วัน = ราคา on target · ถ้าเงียบ 7 วัน = พิจารณาลด 50,000–100,000 บ.
+  </div>
+</section>
+
+<!-- SECTION 6: ACTION CHECKLIST -->
+<section>
+  <h2>6 · Checklist ก่อนลงประกาศ (ทำให้ครบ = ขายเร็วขึ้น 2 เท่า)</h2>
+  <div class="card">
+    <div class="feat-grid" style="grid-template-columns:1fr 1fr">
+      <div class="feat-item"><span class="feat-check">1</span><span><b>ถ่ายรูปใหม่ในสภาพแสงสว่าง</b> — เช้า 9-11 โมง, เปิดม่านทุกบาน, หันกล้องแนวนอน</span></div>
+      <div class="feat-item"><span class="feat-check">2</span><span><b>ถ่ายให้ครบ 10-15 รูป</b> — ทั้งหน้าบ้าน, ห้องนั่งเล่น, ครัว, ห้องนอนทั้ง 3, ห้องน้ำ, สวน, ที่จอดรถ</span></div>
+      <div class="feat-item"><span class="feat-check">3</span><span><b>ทำความสะอาดบ้านก่อนถ่าย</b> — เก็บของ, ลดของสะสมให้โล่ง, เน้นพื้นที่</span></div>
+      <div class="feat-item"><span class="feat-check">4</span><span><b>ถ่ายรูปแผนที่ / street view</b> — ช่วยคนดูเห็นทำเล</span></div>
+      <div class="feat-item"><span class="feat-check">5</span><span><b>ขอยอดหนี้คงเหลือ + นัดโอน จากกรุงศรี</b> — เตรียมให้พร้อมก่อนคนมาดู</span></div>
+      <div class="feat-item"><span class="feat-check">6</span><span><b>สำรองเอกสาร</b> — โฉนด · ทะเบียนบ้าน · สัญญาซื้อขาย · ใบเสร็จค่าส่วนกลาง (สแกนเก็บไว้)</span></div>
+      <div class="feat-item"><span class="feat-check">7</span><span><b>เตรียมเบอร์ + LINE ID + Line OA/QR</b> — ตอบกลับให้ไวภายใน 1 ชม.</span></div>
+      <div class="feat-item"><span class="feat-check">8</span><span><b>ลงประกาศทุกเว็บ + โพสต์ FB Group ในวันเดียวกัน</b> — สร้างโมเมนตัม</span></div>
+      <div class="feat-item"><span class="feat-check">9</span><span><b>Follow-up ผู้ติดต่อใน 48 ชม.</b> — ถ้าไม่ตอบกลับอีก = ส่งข้อความซ้ำอีกครั้ง</span></div>
+      <div class="feat-item"><span class="feat-check">10</span><span><b>นัดดูบ้านวันเสาร์-อาทิตย์ช่วง 10.00-16.00</b> — คนพร้อมมากที่สุด</span></div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div style="font-family:'Inter';font-weight:700;letter-spacing:2px;font-size:11px;color:var(--navy)">
+    RADA<span style="color:var(--emerald)"> · </span>RICHNESS
+  </div>
+  <div style="margin-top:6px">Marketing Kit · สร้างโดย RADA Richness Co., Ltd. · อัปเดต 23 เมษายน 2569</div>
+  <div style="margin-top:4px;font-size:11px">ราคา benchmarks อ้างอิงประกาศจาก DDProperty · Livinginsider · Hipflat · Baania · ENNXO · BaanFinder · Teedin108 · PruksaAgent</div>
+</footer>
+
+</div>
+
+<script>
+  document.querySelectorAll('.tab-btn').forEach(btn=>{
+    btn.addEventListener('click',()=>{
+      document.querySelectorAll('.tab-btn').forEach(b=>b.classList.remove('active'));
+      document.querySelectorAll('.tab-panel').forEach(p=>p.classList.remove('active'));
+      btn.classList.add('active');
+      document.getElementById(btn.dataset.tab).classList.add('active');
+    });
+  });
+</script>
+
+</body>
+</html>
